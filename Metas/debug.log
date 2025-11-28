@@ -1,0 +1,178 @@
+Inicio guardar_registro.php
+POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 2000
+    [llegada] => 6000
+)
+
+Salida: 2000, Llegada: 6000
+Inicio guardar_registro.php
+POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 2000
+    [llegada] => 8000
+)
+
+2025-11-14 19:45:23 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 2000
+    [llegada] => 5000
+)
+
+2025-11-14 19:46:14 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 2000
+    [llegada] => 4000
+)
+
+2025-11-14 19:46:26 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 2000
+    [llegada] => 5000
+)
+
+2025-11-14 19:46:58 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 2000
+    [llegada] => 4000
+)
+
+2025-11-14 19:47:55 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 0
+    [llegada] => 2000
+)
+
+2025-11-14 19:51:50 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 1000
+    [llegada] => 10000
+)
+
+2025-11-14 19:52:31 POST: Array
+(
+    [fecha] => 2025-11-15
+    [salida] => 2000
+    [llegada] => 6000
+)
+
+2025-11-14 19:52:46 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 2000
+    [llegada] => 4000
+)
+
+2025-11-14 19:53:02 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 0
+    [llegada] => 1000
+)
+
+2025-11-14 19:53:35 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 0
+    [llegada] => 2000
+)
+
+2025-11-14 19:55:01 POST: Array
+(
+    [fecha] => 2025-11-15
+    [salida] => 20000
+    [llegada] => 115000
+)
+
+2025-11-14 20:03:52 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 10000
+    [llegada] => 125700
+)
+
+2025-11-14 20:15:32 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 10000
+    [llegada] => 80000
+)
+
+2025-11-14 20:16:55 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 10000
+    [llegada] => 55000
+)
+
+2025-11-14 20:17:22 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 10000
+    [llegada] => 32000
+)
+
+2025-11-14 20:19:02 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 10000
+    [llegada] => 85700
+)
+
+2025-11-14 20:19:28 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 20000
+    [llegada] => 90000
+)
+
+2025-11-14 20:19:50 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 10000
+    [llegada] => 90000
+)
+
+2025-11-14 20:20:07 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 20000
+    [llegada] => 50000
+)
+
+2025-11-14 20:20:21 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 0
+    [llegada] => 15000
+)
+
+2025-11-14 20:20:34 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 0
+    [llegada] => 9000
+)
+
+2025-11-14 20:20:48 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 0
+    [llegada] => 10000
+)
+
+2025-11-14 20:21:05 POST: Array
+(
+    [fecha] => 2025-11-14
+    [salida] => 12000
+    [llegada] => 50000
+)
+
